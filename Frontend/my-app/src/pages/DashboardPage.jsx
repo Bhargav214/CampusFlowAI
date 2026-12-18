@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useMemo } from "react";
+import { Suspense, lazy, useEffect, useState, useMemo } from "react";
 import { useNavigate } from "react-router-dom";
 import {
   Users,
@@ -29,7 +29,7 @@ import PageHeader from "../components/ui/PageHeader";
 import StatCard from "../components/ui/StatCard";
 import StatusBadge from "../components/ui/StatusBadge";
 import DataTable from "../components/ui/DataTable";
-import CampusScene from "../components/dashboard/CampusScene";
+const CampusScene = lazy(() => import("../components/dashboard/CampusScene"));
 import SubjectDetailPanel from "../components/SubjectDetailPanel";
 import AnalyticsDetailPanel from "../components/AnalyticsDetailPanel";
 import AskCampusFlowAI from "../components/dashboard/AskCampusFlowAI";
@@ -237,15 +237,32 @@ export default function DashboardPage() {
               Click and drag to rotate · Click building or subject nodes for deep insights
             </span>
           </div>
-          <CampusScene
-            totalStudents={totalStudents}
-            attendance={attendance}
-            averageMarks={averageMarks}
-            highRisk={highRisk}
-            subjectPerformance={subjects}
-            onNodeClick={setSelectedNode}
-            onSubjectClick={setSelectedSubject}
-          />
+          <Suspense
+            fallback={
+              <div
+                style={{
+                  height: "420px",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  color: "var(--text-muted)",
+                  fontSize: "13px",
+                }}
+              >
+                Loading 3D Campus Map...
+              </div>
+            }
+          >
+            <CampusScene
+              totalStudents={totalStudents}
+              attendance={attendance}
+              averageMarks={averageMarks}
+              highRisk={highRisk}
+              subjectPerformance={subjects}
+              onNodeClick={setSelectedNode}
+              onSubjectClick={setSelectedSubject}
+            />
+          </Suspense>
         </div>
       )}
 
