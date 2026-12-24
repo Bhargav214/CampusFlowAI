@@ -287,7 +287,7 @@ export default function ETLPage() {
                       : isActive
                       ? "var(--accent)"
                       : "var(--bg-elevated)",
-                    color: isCompleted || isActive ? "#FFFFFF" : "var(--text-muted)",
+                    color: isCompleted || isActive ? "var(--accent-text)" : "var(--text-muted)",
                     flexShrink: 0,
                   }}
                 >
@@ -365,7 +365,7 @@ export default function ETLPage() {
                     height: "36px",
                     borderRadius: "8px",
                     background: isSelected ? "var(--accent)" : "var(--bg-elevated)",
-                    color: isSelected ? "#FFFFFF" : "var(--text-secondary)",
+                    color: isSelected ? "var(--accent-text)" : "var(--text-secondary)",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",

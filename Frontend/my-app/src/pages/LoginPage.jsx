@@ -107,7 +107,7 @@ export default function LoginPage() {
                 height: "36px",
                 borderRadius: "8px",
                 background: "var(--accent)",
-                color: "#FFFFFF",
+                color: "var(--accent-text)",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",

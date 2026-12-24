@@ -7,26 +7,26 @@ function Building() {
             {/* Main building */}
             <mesh position={[0, 0.8, 0]}>
                 <boxGeometry args={[3, 1.6, 2]} />
-                <meshStandardMaterial color="#334155" />
+                <meshStandardMaterial color="#1F302A" />
             </mesh>
             {/* Roof */}
             <mesh position={[0, 1.9, 0]} rotation={[0, Math.PI / 4, 0]}>
                 <coneGeometry args={[2.3, 1.2, 4]} />
-                <meshStandardMaterial color="#0f172a" />
+                <meshStandardMaterial color="#131E1A" />
             </mesh>
             {/* Door */}
             <mesh position={[0, 0.35, 1.03]}>
                 <boxGeometry args={[0.6, 0.9, 0.08]} />
-                <meshStandardMaterial color="#38bdf8" />
+                <meshStandardMaterial color="#34D399" />
             </mesh>
             {/* Windows */}
             <mesh position={[-0.9, 1, 1.03]}>
                 <boxGeometry args={[0.45, 0.45, 0.08]} />
-                <meshStandardMaterial color="#7dd3fc" />
+                <meshStandardMaterial color="#6EE7B7" />
             </mesh>
             <mesh position={[0.9, 1, 1.03]}>
                 <boxGeometry args={[0.45, 0.45, 0.08]} />
-                <meshStandardMaterial color="#7dd3fc" />
+                <meshStandardMaterial color="#6EE7B7" />
             </mesh>
         </group>
     );
@@ -39,7 +39,7 @@ function StatLabel({ position, title, value, onClick }) {
                 <Text fontSize={0.28} color="white" anchorX="center" anchorY="middle">
                     {title}
                 </Text>
-                <Text position={[0, -0.4, 0]} fontSize={0.45} color="#38bdf8" anchorX="center" anchorY="middle">
+                <Text position={[0, -0.4, 0]} fontSize={0.45} color="#34D399" anchorX="center" anchorY="middle">
                     {value}
                 </Text>
             </group>

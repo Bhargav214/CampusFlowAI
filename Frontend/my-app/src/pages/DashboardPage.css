@@ -43,7 +43,7 @@
 
 .segmented-btn.active {
   background: var(--accent);
-  color: #FFFFFF;
+  color: var(--accent-text);
   font-weight: 600;
 }
 
@@ -224,7 +224,7 @@
   gap: 14px;
   padding: 14px 16px;
   background: var(--danger-soft);
-  border: 1px solid rgba(244, 63, 94, 0.2);
+  border: 1px solid var(--danger-soft);
   border-radius: var(--radius-sm);
   margin-bottom: 16px;
 }
@@ -438,7 +438,7 @@
   padding: 40px;
   text-align: center;
   background: var(--bg-card);
-  border: 1px solid rgba(244, 63, 94, 0.3);
+  border: 1px solid var(--danger-soft);
   border-radius: var(--radius-md);
   color: var(--danger);
   max-width: 500px;

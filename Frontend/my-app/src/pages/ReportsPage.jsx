@@ -134,8 +134,8 @@ function PrintableOfficialReportModal({ onClose }) {
           }}
         >
           <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-            <Printer size={18} color="#4F46E5" />
-            <strong style={{ fontSize: "14px", color: "#0F172A" }}>
+            <Printer size={18} color="#14532D" />
+            <strong style={{ fontSize: "14px", color: "#1C1917" }}>
               Official Institutional Report Preview
             </strong>
           </div>
@@ -143,7 +143,7 @@ function PrintableOfficialReportModal({ onClose }) {
             <button
               onClick={handlePrint}
               style={{
-                background: "#4F46E5",
+                background: "#14532D",
                 color: "#FFFFFF",
                 border: "none",
                 padding: "8px 16px",
@@ -197,7 +197,7 @@ function PrintableOfficialReportModal({ onClose }) {
                   fontSize: "11px",
                   fontWeight: 800,
                   letterSpacing: "1.2px",
-                  color: "#4F46E5",
+                  color: "#14532D",
                   textTransform: "uppercase",
                   marginBottom: "4px",
                 }}

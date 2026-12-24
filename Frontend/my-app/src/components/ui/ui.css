@@ -44,7 +44,7 @@
   border-radius: 999px;
   background: var(--accent-soft);
   color: var(--accent);
-  border: 1px solid rgba(99, 102, 241, 0.25);
+  border: 1px solid var(--accent-mid);
   letter-spacing: 0.3px;
 }
 
@@ -343,6 +343,7 @@
   border-bottom: 1px solid var(--border);
   color: var(--text-secondary);
   vertical-align: middle;
+  font-variant-numeric: tabular-nums;
 }
 
 .data-table-tr {
@@ -427,7 +428,7 @@
 .data-table-page-btn.active {
   background: var(--accent);
   border-color: var(--accent);
-  color: #FFFFFF;
+  color: var(--accent-text);
   font-weight: 600;
 }
 

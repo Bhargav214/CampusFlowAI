@@ -1,63 +1,62 @@
 /* ================================================================
    CAMPUSFLOW AI - DUAL-THEME SAAS DESIGN SYSTEM
-   Linear / Vercel / Stripe Dashboard inspired tokens
+   Forest Emerald & Warm Paper Theme
    ================================================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
-
-/* Default / Dark Theme Tokens */
+/* Light Mode Tokens (Warm Paper & Forest Emerald) */
 :root,
-[data-theme="dark"] {
-  --font: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+[data-theme="light"] {
+  --font: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
   /* Surfaces & Backgrounds */
-  --bg: #0B0F19;
-  --bg-secondary: #111827;
-  --bg-card: #151D2C;
-  --bg-elevated: #1E293B;
-  --bg-hover: #1E293B;
-  --bg-active: #273549;
+  --bg: #F7F6F2;
+  --bg-secondary: #EFECE4;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #FAF9F5;
+  --bg-hover: #EFECE4;
+  --bg-active: #E5E2D9;
 
   /* Borders */
-  --border: #1E293B;
-  --border-hover: #334155;
-  --border-accent: #6366F1;
+  --border: #E5E2D9;
+  --border-hover: #D4CFC3;
+  --border-accent: #14532D;
 
   /* Typography */
-  --text-primary: #F8FAFC;
-  --text-secondary: #94A3B8;
-  --text-muted: #64748B;
-  --text-accent: #818CF8;
+  --text-primary: #1C1917;
+  --text-secondary: #57534E;
+  --text-muted: #8C867E;
+  --text-accent: #14532D;
 
-  /* Primary Accent (Indigo) */
-  --accent: #6366F1;
-  --accent-hover: #818CF8;
-  --accent-soft: rgba(99, 102, 241, 0.15);
-  --accent-dim: rgba(99, 102, 241, 0.15);
-  --accent-mid: rgba(99, 102, 241, 0.25);
-  --accent-glow: rgba(99, 102, 241, 0.08);
+  /* Primary Accent (Forest Emerald) */
+  --accent: #14532D;
+  --accent-hover: #166534;
+  --accent-soft: rgba(20, 83, 45, 0.09);
+  --accent-dim: rgba(20, 83, 45, 0.09);
+  --accent-mid: rgba(20, 83, 45, 0.22);
+  --accent-glow: rgba(20, 83, 45, 0.05);
+  --accent-text: #FFFFFF;
 
   /* Status Colors */
-  --success: #10B981;
-  --success-soft: rgba(16, 185, 129, 0.12);
-  --success-dim: rgba(16, 185, 129, 0.12);
+  --success: #0D9488;
+  --success-soft: rgba(13, 148, 136, 0.11);
+  --success-dim: rgba(13, 148, 136, 0.11);
 
-  --warning: #F59E0B;
-  --warning-soft: rgba(245, 158, 11, 0.12);
-  --warning-dim: rgba(245, 158, 11, 0.12);
+  --warning: #B45309;
+  --warning-soft: rgba(180, 83, 9, 0.11);
+  --warning-dim: rgba(180, 83, 9, 0.11);
 
-  --danger: #F43F5E;
-  --danger-soft: rgba(244, 63, 94, 0.12);
-  --danger-dim: rgba(244, 63, 94, 0.12);
+  --danger: #B91C1C;
+  --danger-soft: rgba(185, 28, 28, 0.10);
+  --danger-dim: rgba(185, 28, 28, 0.10);
 
   /* Secondary Accents / Aliases for backward compatibility */
-  --purple: #818CF8;
-  --purple-dim: rgba(129, 140, 248, 0.15);
+  --purple: #0D9488;
+  --purple-dim: rgba(13, 148, 136, 0.11);
 
   /* Shadows */
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
-  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
-  --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.55);
+  --shadow-sm: 0 1px 2px rgba(28, 25, 23, 0.05);
+  --shadow-md: 0 6px 18px rgba(28, 25, 23, 0.07);
+  --shadow-lg: 0 12px 28px rgba(28, 25, 23, 0.10);
 
   /* Radii & Transitions */
   --radius-sm: 6px;
@@ -69,58 +68,59 @@
   --transition-fast: 0.1s ease;
 }
 
-/* Light Theme Tokens (Classroom projectors / High contrast) */
-[data-theme="light"] {
-  --font: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+/* Dark Mode Tokens (Deep Pine & Sage Emerald) */
+[data-theme="dark"] {
+  --font: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
   /* Surfaces & Backgrounds */
-  --bg: #F8FAFC;
-  --bg-secondary: #F1F5F9;
-  --bg-card: #FFFFFF;
-  --bg-elevated: #F8FAFC;
-  --bg-hover: #F1F5F9;
-  --bg-active: #E2E8F0;
+  --bg: #0D1512;
+  --bg-secondary: #131E1A;
+  --bg-card: #17241F;
+  --bg-elevated: #1F302A;
+  --bg-hover: #1F302A;
+  --bg-active: #243831;
 
   /* Borders */
-  --border: #E2E8F0;
-  --border-hover: #CBD5E1;
-  --border-accent: #4F46E5;
+  --border: #243831;
+  --border-hover: #334E44;
+  --border-accent: #34D399;
 
   /* Typography */
-  --text-primary: #0F172A;
-  --text-secondary: #475569;
-  --text-muted: #94A3B8;
-  --text-accent: #4F46E5;
+  --text-primary: #F5F3EE;
+  --text-secondary: #A8B3AC;
+  --text-muted: #6E7D75;
+  --text-accent: #34D399;
 
-  /* Primary Accent (Indigo) */
-  --accent: #4F46E5;
-  --accent-hover: #4338CA;
-  --accent-soft: rgba(79, 70, 229, 0.1);
-  --accent-dim: rgba(79, 70, 229, 0.1);
-  --accent-mid: rgba(79, 70, 229, 0.2);
-  --accent-glow: rgba(79, 70, 229, 0.05);
+  /* Primary Accent (Sage Emerald) */
+  --accent: #34D399;
+  --accent-hover: #6EE7B7;
+  --accent-soft: rgba(52, 211, 153, 0.14);
+  --accent-dim: rgba(52, 211, 153, 0.14);
+  --accent-mid: rgba(52, 211, 153, 0.26);
+  --accent-glow: rgba(52, 211, 153, 0.08);
+  --accent-text: #062117;
 
   /* Status Colors */
-  --success: #10B981;
-  --success-soft: rgba(16, 185, 129, 0.12);
-  --success-dim: rgba(16, 185, 129, 0.12);
+  --success: #2DD4BF;
+  --success-soft: rgba(45, 212, 191, 0.14);
+  --success-dim: rgba(45, 212, 191, 0.14);
 
   --warning: #F59E0B;
-  --warning-soft: rgba(245, 158, 11, 0.12);
-  --warning-dim: rgba(245, 158, 11, 0.12);
+  --warning-soft: rgba(245, 158, 11, 0.14);
+  --warning-dim: rgba(245, 158, 11, 0.14);
 
-  --danger: #EF4444;
-  --danger-soft: rgba(239, 68, 68, 0.12);
-  --danger-dim: rgba(239, 68, 68, 0.12);
+  --danger: #F87171;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+  --danger-dim: rgba(248, 113, 113, 0.14);
 
   /* Secondary Accents / Aliases for backward compatibility */
-  --purple: #6366F1;
-  --purple-dim: rgba(99, 102, 241, 0.12);
+  --purple: #2DD4BF;
+  --purple-dim: rgba(45, 212, 191, 0.14);
 
   /* Shadows */
-  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
-  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
-  --shadow-lg: 0 12px 28px rgba(15, 23, 42, 0.12);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 24px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.55);
 
   /* Radii & Transitions */
   --radius-sm: 6px;
@@ -243,7 +243,7 @@ img, svg {
   justify-content: center;
   gap: 8px;
   background: var(--accent);
-  color: #FFFFFF;
+  color: var(--accent-text);
   border: 1px solid transparent;
   border-radius: var(--radius-sm);
   padding: 8px 14px;

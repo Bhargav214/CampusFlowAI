@@ -517,7 +517,7 @@ export default function AttendancePage() {
                                 alignItems: "center",
                                 gap: "4px",
                                 background: isPresent ? "var(--success)" : "transparent",
-                                color: isPresent ? "#FFFFFF" : "var(--text-secondary)",
+                                color: isPresent ? "var(--accent-text)" : "var(--text-secondary)",
                                 transition: "all 0.15s ease",
                               }}
                             >

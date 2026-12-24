@@ -45,7 +45,7 @@ import PageHeader from "../components/ui/PageHeader";
 import StatCard from "../components/ui/StatCard";
 
 // Color palette for charts
-const CHART_COLORS = ["#38BDF8", "#818CF8", "#A855F7", "#10B981", "#F59E0B", "#F43F5E", "#06B6D4"];
+const CHART_COLORS = ["var(--accent)", "var(--success)", "var(--warning)", "var(--text-secondary)", "var(--accent-hover)", "var(--danger)"];
 
 export default function DepartmentsPage() {
   const { user } = useAuth();
@@ -456,7 +456,7 @@ export default function DepartmentsPage() {
           <div className="dept-analytics-header">
             <div>
               <h2 className="dept-analytics-title">
-                <BarChart2 size={18} color="#38bdf8" />
+                <BarChart2 size={18} color="var(--accent)" />
                 Department Comparisons & Distribution
               </h2>
               <div className="dept-analytics-sub">
@@ -478,8 +478,8 @@ export default function DepartmentsPage() {
               <div style={{ width: "100%", height: 240 }}>
                 <ResponsiveContainer width="100%" height="100%">
                   <BarChart data={barChartData} margin={{ top: 10, right: 10, left: -20, bottom: 0 }}>
-                    <XAxis dataKey="code" stroke="#64748b" fontSize={11} tickLine={false} />
-                    <YAxis stroke="#64748b" fontSize={11} tickLine={false} />
+                    <XAxis dataKey="code" stroke="var(--text-muted)" fontSize={11} tickLine={false} />
+                    <YAxis stroke="var(--text-muted)" fontSize={11} tickLine={false} />
                     <Tooltip
                       contentStyle={{
                         background: "var(--bg-card)",
@@ -492,9 +492,9 @@ export default function DepartmentsPage() {
                       cursor={{ fill: "var(--bg-hover)" }}
                     />
                     <Legend wrapperStyle={{ fontSize: "11px", paddingTop: "10px" }} />
-                    <Bar dataKey="students" name="Students" fill="#38bdf8" radius={[4, 4, 0, 0]} />
-                    <Bar dataKey="faculty" name="Faculty" fill="#818cf8" radius={[4, 4, 0, 0]} />
-                    <Bar dataKey="subjects" name="Subjects" fill="#a855f7" radius={[4, 4, 0, 0]} />
+                    <Bar dataKey="students" name="Students" fill="var(--accent)" radius={[4, 4, 0, 0]} />
+                    <Bar dataKey="faculty" name="Faculty" fill="var(--success)" radius={[4, 4, 0, 0]} />
+                    <Bar dataKey="subjects" name="Subjects" fill="var(--warning)" radius={[4, 4, 0, 0]} />
                   </BarChart>
                 </ResponsiveContainer>
               </div>
@@ -1100,7 +1100,7 @@ export default function DepartmentsPage() {
                   <div className="dept-risk-breakdown-card">
                     <div className="dept-risk-header">
                       <div className="dept-risk-title">
-                        <ShieldAlert size={16} color="#38bdf8" />
+                        <ShieldAlert size={16} color="var(--accent)" />
                         <span>AI Academic Risk Classification</span>
                       </div>
                       <span className="dept-eyebrow-pill">Predictive Analysis</span>
@@ -1146,7 +1146,7 @@ export default function DepartmentsPage() {
                       Current curriculum subjects and mentoring faculty allocation
                     </div>
                     <div className="grid grid-cols-2 gap-4 mt-2" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
-                      <div style={{ padding: "12px", background: "#090e1b", borderRadius: "8px" }}>
+                      <div style={{ padding: "12px", background: "var(--bg-elevated)", border: "1px solid var(--border)", borderRadius: "8px" }}>
                         <span style={{ fontSize: "11px", color: "var(--text-muted)", display: "block" }}>
                           Configured Subjects
                         </span>
@@ -1154,11 +1154,11 @@ export default function DepartmentsPage() {
                           {analyticsData.total_subjects} Modules
                         </strong>
                       </div>
-                      <div style={{ padding: "12px", background: "#090e1b", borderRadius: "8px" }}>
+                      <div style={{ padding: "12px", background: "var(--bg-elevated)", border: "1px solid var(--border)", borderRadius: "8px" }}>
                         <span style={{ fontSize: "11px", color: "var(--text-muted)", display: "block" }}>
                           Student-Faculty Ratio
                         </span>
-                        <strong style={{ fontSize: "18px", color: "#38bdf8" }}>
+                        <strong style={{ fontSize: "18px", color: "var(--accent)" }}>
                           {analyticsData.total_faculty > 0
                             ? (analyticsData.total_students / analyticsData.total_faculty).toFixed(1)
                             : analyticsData.total_students}{" "}

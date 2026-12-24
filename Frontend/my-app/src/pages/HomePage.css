@@ -1,6 +1,6 @@
 /* ================================================================
    CAMPUSFLOW AI - PUBLIC SAAS LANDING PAGE
-   Crisp Light/Dark Indigo Design (Linear / Vercel / Stripe style)
+   Forest Emerald & Warm Paper Theme
    ================================================================ */
 
 .landing-page {
@@ -55,7 +55,7 @@
   height: 30px;
   border-radius: var(--radius-sm);
   background: var(--accent);
-  color: #ffffff;
+  color: var(--accent-text);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -84,7 +84,7 @@
   border-radius: 4px;
   background: var(--accent-soft);
   color: var(--accent);
-  border: 1px solid rgba(99, 102, 241, 0.25);
+  border: 1px solid var(--accent-mid);
   letter-spacing: 0.4px;
 }
 
@@ -159,7 +159,7 @@
   padding: 5px 12px;
   border-radius: 999px;
   background: var(--accent-soft);
-  border: 1px solid rgba(99, 102, 241, 0.22);
+  border: 1px solid var(--accent-mid);
   color: var(--text-accent);
   font-size: 12px;
   font-weight: 600;
@@ -299,7 +299,7 @@
 
 .landing-preview-tab.active {
   background: var(--accent);
-  color: #ffffff;
+  color: var(--accent-text);
   font-weight: 600;
 }
 
@@ -374,6 +374,7 @@
 .mockup-kpi-value {
   font-size: 18px;
   font-weight: 700;
+  font-variant-numeric: tabular-nums;
   color: var(--text-primary);
   letter-spacing: -0.02em;
   line-height: 1.2;
@@ -477,7 +478,7 @@
   width: 100%;
   border-radius: 8px;
   overflow: hidden;
-  background: #0b0f19;
+  background: #0d1512;
   border: 1px solid var(--border);
   position: relative;
 }
@@ -496,7 +497,7 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  color: #94a3b8;
+  color: #a8b3ac;
   font-size: 13px;
   text-align: center;
   padding: 20px;
